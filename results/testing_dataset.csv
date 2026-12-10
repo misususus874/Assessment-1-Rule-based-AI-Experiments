@@ -1,0 +1,72 @@
+fdc_id,description,food_category,protein,fat,carbohydrate,water,classification
+2512379,"Millet, whole grain",Cereal Grains and Pasta,10.0,4.19,74.4,10.2,Plant-derived
+2685569,"Squash, summer, yellow, includes skin, raw",Vegetables and Vegetable Products,0.891,0.135,4.39,94.0,Plant-derived
+2346404,"Sweet potatoes, orange flesh, without skin, raw",Vegetables and Vegetable Products,1.58,0.375,17.3,79.5,Plant-derived
+2346396,"Oats, whole grain, rolled, old fashioned",Cereal Grains and Pasta,13.5,5.89,68.7,10.2,Plant-derived
+2710822,"Arugula, baby, raw",Vegetables and Vegetable Products,1.65,0.325,5.37,90.9,Plant-derived
+2346403,"Potatoes, gold, without skin, raw",Vegetables and Vegetable Products,1.81,0.264,16.0,81.1,Plant-derived
+2346399,"Cherries, sweet, dark red, raw",Fruits and Fruit Juices,1.04,0.192,16.2,82.2,Plant-derived
+323697,"Egg, white, raw, frozen, pasteurized",Dairy and Egg Products,10.1,0.16,0.74,88.3,Animal-derived
+2644287,"Beans, cannellini, canned, sodium added, drained and rinsed",Legumes and Legume Products,7.41,1.17,18.8,71.5,Plant-derived
+2346401,"Potatoes, russet, without skin, raw",Vegetables and Vegetable Products,2.27,0.36,17.8,78.6,Plant-derived
+746772,"Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",Dairy and Egg Products,3.38,0.95,5.18,89.7,Animal-derived
+1105314,"Bananas, ripe and slightly ripe, raw",Fruits and Fruit Juices,0.74,0.29,23.0,75.3,Plant-derived
+321358,"Hummus, commercial",Legumes and Legume Products,7.35,17.1,14.9,58.7,Plant-derived
+327046,"Kiwifruit, green, raw",Fruits and Fruit Juices,1.06,0.44,14.0,83.9,Plant-derived
+2779241,"Quinoa, puffed, organic",Cereal Grains and Pasta,8.25,3.59,78.4,8.43,Plant-derived
+2779261,"Brown rice, flour, coarse ground, pre-gelatinized, organic",Cereal Grains and Pasta,7.38,3.02,81.6,6.61,Plant-derived
+2727572,"Beef, short loin (NY strip steak), raw",Beef Products,21.3,11.5,0.221,66.0,Animal-derived
+2515378,"Nuts, macadamia nuts, raw",Nut and Seed Products,7.79,64.9,24.1,1.83,Plant-derived
+2346386,"Cream, heavy",Dairy and Egg Products,2.02,35.6,3.8,58.1,Animal-derived
+2646170,"Chicken, breast, boneless, skinless, raw",Poultry Products,22.5,1.93,0.0,74.8,Animal-derived
+2515379,"Nuts, pistachio nuts, raw",Nut and Seed Products,20.5,45.0,27.7,3.95,Plant-derived
+2747669,"Snapper, frozen, wild caught",Finfish and Shellfish Products,20.7,0.569,0.441,77.2,Animal-derived
+2346387,"Cream, sour, full fat",Dairy and Egg Products,3.07,18.0,5.56,72.6,Animal-derived
+2779246,"Winter wheat, hard red, puffed, organic",Cereal Grains and Pasta,11.0,2.21,77.9,7.25,Plant-derived
+1999632,"Spinach, baby",Vegetables and Vegetable Products,2.85,0.619,2.41,92.5,Plant-derived
+2515382,"Flour, coconut",Nut and Seed Products,16.1,15.3,58.9,4.69,Plant-derived
+323604,"Egg, whole, raw, frozen, pasteurized",Dairy and Egg Products,12.3,10.3,0.91,75.4,Animal-derived
+2779254,"Wheat, durum, puffed",Cereal Grains and Pasta,16.6,2.72,70.9,8.21,Plant-derived
+1750339,"Apples, red delicious, with skin, raw",Fruits and Fruit Juices,0.188,0.212,14.8,84.7,Plant-derived
+323505,"Kale, raw",Vegetables and Vegetable Products,2.92,1.49,4.42,89.6,Plant-derived
+2747662,"Peppers, poblano, seeded, raw",Vegetables and Vegetable Products,1.43,0.191,5.14,92.8,Plant-derived
+2710821,"Wild rice, dry, raw",Cereal Grains and Pasta,12.8,1.7,75.7,8.43,Plant-derived
+2779258,"Sorghum, flour, pre-gelatinized, organic",Cereal Grains and Pasta,9.06,3.04,77.6,9.0,Plant-derived
+746761,"Beef, round, top round roast, boneless, separable lean only, trimmed to 0"" fat, select, raw",Beef Products,23.7,2.41,0.0,73.3,Animal-derived
+1104766,"Flour, soy, full-fat",Legumes and Legume Products,38.6,20.7,27.9,7.85,Plant-derived
+2003603,"Mushroom, beech",Vegetables and Vegetable Products,2.18,0.449,6.76,89.8,Plant-derived
+2727573,"Beef, tenderloin steak, raw",Beef Products,21.1,6.46,0.18,71.2,Animal-derived
+2684441,"Fish, salmon, Atlantic, farm raised, raw",Finfish and Shellfish Products,20.3,13.1,0.0,65.8,Animal-derived
+2779243,"Millet, puffed, organic",Cereal Grains and Pasta,12.3,4.44,73.9,8.13,Plant-derived
+2747672,"Swordfish, frozen, wild caught",Finfish and Shellfish Products,19.2,8.12,0.45,70.9,Animal-derived
+790146,"Flour, bread, white, enriched, unbleached",Cereal Grains and Pasta,14.3,1.65,72.8,10.7,Plant-derived
+2747670,"Snow crab, legs only, frozen  ",Finfish and Shellfish Products,15.5,0.294,1.11,80.3,Animal-derived
+746785,"Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",Poultry Products,27.1,11.6,0.0,61.1,Animal-derived
+2003594,"Cranberry juice, not fortified, from concentrate, shelf stable",Fruits and Fruit Juices,0.0,0.338,7.26,92.3,Plant-derived
+2768188,"Alaska Pollock, raw",Finfish and Shellfish Products,17.3,0.992,0.057,80.4,Animal-derived
+2727568,"Chicken, wing, meat and skin, raw",Poultry Products,18.4,10.6,-0.459,70.7,Animal-derived
+2779266,"Corn, flour, pre-gelatinized",Cereal Grains and Pasta,6.62,1.13,83.9,8.05,Plant-derived
+2685580,"Tomato, paste, canned, without salt added",Vegetables and Vegetable Products,4.23,0.732,20.2,71.9,Plant-derived
+2647442,"Cheese, queso fresco, solid",Dairy and Egg Products,18.9,23.4,2.96,51.4,Animal-derived
+331897,"Chicken, broilers or fryers, drumstick, meat only, cooked, braised",Poultry Products,23.9,5.95,0.0,69.9,Animal-derived
+2758992,"Bologna, classic",Sausages and Luncheon Meats,11.1,21.6,4.69,58.9,Animal-derived
+2346390,"Lettuce, leaf, red, raw",Vegetables and Vegetable Products,0.883,0.106,3.26,95.0,Plant-derived
+333281,"Tomatoes, canned, red, ripe, diced",Vegetables and Vegetable Products,0.84,0.5,3.32,94.6,Plant-derived
+2644282,"Chickpeas, (garbanzo beans, bengal gram), dry",Legumes and Legume Products,21.3,6.27,60.4,8.77,Plant-derived
+2758991,"Bologna, beef",Sausages and Luncheon Meats,12.1,22.9,3.29,58.6,Animal-derived
+2779268,"Kernza flour, pre-gelatinized",Cereal Grains and Pasta,19.6,3.84,68.4,5.64,Plant-derived
+1104867,"Flour, rice, glutinous",Cereal Grains and Pasta,6.69,1.16,80.1,11.8,Plant-derived
+746758,"Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0"" fat, select, cooked, roasted",Beef Products,27.7,6.36,0.0,65.7,Animal-derived
+2747654,"Cod, Pacific or Alaskan, frozen, wild caught",Finfish and Shellfish Products,14.2,0.216,0.524,83.5,Animal-derived
+2710843,"Plantains, overripe, raw",Fruits and Fruit Juices,1.17,0.99,29.2,67.7,Plant-derived
+1104647,"Garlic, raw",Vegetables and Vegetable Products,6.62,0.38,28.2,63.1,Plant-derived
+2710829,"Fonio, grain, dry, raw",Cereal Grains and Pasta,7.17,1.69,81.3,9.37,Plant-derived
+2710825,"Rice, black, unenriched, raw",Cereal Grains and Pasta,7.57,3.44,77.2,10.5,Plant-derived
+2758982,"Baked beans, Original, canned, with pork",Legumes and Legume Products,4.62,0.95,23.8,69.0,Plant-derived
+1999627,"Mushroom, oyster",Vegetables and Vegetable Products,2.9,0.188,6.94,89.2,Plant-derived
+746759,"Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, choice, raw",Beef Products,22.8,6.39,0.0,69.9,Animal-derived
+790085,"Flour, whole wheat, unenriched",Cereal Grains and Pasta,15.1,2.73,71.2,9.44,Plant-derived
+2512380,"Rice, brown, long grain, unenriched, raw",Cereal Grains and Pasta,7.25,3.31,76.7,11.5,Plant-derived
+2003593,"Grape juice, white, with added vitamin C, from concentrate, shelf stable",Fruits and Fruit Juices,0.094,0.265,15.8,83.7,Plant-derived
+2644288,"Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed",Legumes and Legume Products,7.02,3.1,20.3,68.6,Plant-derived
+2747663,"Peppers, serrano, seeded, raw",Vegetables and Vegetable Products,0.856,0.141,6.14,92.4,Plant-derived
